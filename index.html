@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="main__calculator">
+            <div class="mileage__calculator" id="block">
+                <p class="mileage__text">Пробег</p>
+                <input type="number" placeholder="Пробег в конце смены"  class="new__mileage">
+                &minus;
+                <input type="number" placeholder="Пробег в начале смены" class="old__mileage">
+                &#61;
+                <output type="number" class="mileage__output">_</output>
+            </div>
+            <div class="whole-amount__calculator" id="block">
+                <p class="whole__amount-text">Касса</p>
+                <input type="number" placeholder="Касса до 24.00" class="until-midnight__amount">
+                &minus;
+                <input type="number" placeholder="Касса начальная" class="initial__amout">
+                &plus;
+                <input type="number" placeholder="Касса после 24.00" class="after-midnight__amount">
+                &#61;
+                <output class="result__amount">_</output>
+            </div>
+            <div class="own__money" id="block">
+                <p class="my-money__text">Мои деньги</p>
+                <output class="my-money__result">_</output>
+            </div>
+            <div class="his__money" id="block">
+                <p class="his-money__text">Твои</p>
+                <output class="his-money__result">_</output>
+                
+            </div>
+            <div class="non-cash" id="block">
+                <p class="non-cash__text">Безнал</p>
+                <input type="number" class="non-cash__input"> 
+                <output class="non-cash__output">_</output>
+                
+                <button class="add-element__btn">Добавить заказ по безналу</button>
+            </div>
+            <div class="gas" id="block">
+                <p class="gas__text">Заправка</p>
+                <input type="number" placeholder="Цена заправки" class="gas__amount">
+                &#61;
+                <output class="gas__result">_</output>
+                
+            </div>
+            <div class="residual__money" id="block">
+                <p class="residual__money-text">Чистые</p>
+                <output class="his-money__result">Все деньги Ильи</output>
+                &minus;
+                <output class="non-cash__output">безнал</output>
+                &minus;
+                <output class="gas__result">заправка</output>
+                &#61;
+                <output class="residual__money-result">_</output>
+            </div>
+            <!-- <div class="full__report" id="block">
+                <p class="full__report-text">Общая</p>
+            </div> -->
+            <div class="balance" id="block">
+                <p class="balance-text">Баланс</p>
+                <input type="number" class="balance__input">
+                &#61;
+                <output class="balance__output">X</output>
+            </div>
+            <div class="main__button">
+                <button class="main__button">Посчитать</button>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
